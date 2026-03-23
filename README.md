@@ -1,7 +1,5 @@
 <div align="center">
-
   <h1>Hi! I'm crashyumy 👋</h1>
-
   <br>
   <h3>My Skills</h3>
   <p>
